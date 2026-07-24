@@ -1,0 +1,6 @@
+{
+  "name": "Global Cash Automator",
+  "description": "글로벌 자금 통합 및 AI 자동 분류 시스템 - 해외 법인 엑셀 수집, 자금일보 및 SAP 업로드 마스터 시트 자동 생성",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
